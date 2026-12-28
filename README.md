@@ -1,6 +1,6 @@
 # Lucas Otero | Junior SOC Analyst
 
-\<p align="center">
+<p align="center">
 &#x20; \<img src="[https://img.shields.io/badge/BLUE_TEAM-SOC_ANALYST-087EA4?style=for-the-badge&logo=shield&logoColor=white](https://img.shields.io/badge/BLUE_TEAM-SOC_ANALYST-087EA4?style=for-the-badge\&logo=shield\&logoColor=white)" />
 &#x20; \<img src="[https://img.shields.io/badge/FOCUS-SECURITY_OPERATIONS-123B5D?style=for-the-badge](https://img.shields.io/badge/FOCUS-SECURITY_OPERATIONS-123B5D?style=for-the-badge)" />
 &#x20; \<img src="[https://img.shields.io/badge/STATUS-OPEN_TO_WORK-16865C?style=for-the-badge](https://img.shields.io/badge/STATUS-OPEN_TO_WORK-16865C?style=for-the-badge)" />
@@ -8,7 +8,7 @@
 
 \<p align="center">
 &#x20; \<b>Cybersecurity | Blue Team | Security Operations | Incident Response\</b>
-\</p>
+</p>
 
 ---
 
