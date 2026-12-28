@@ -1,5 +1,3 @@
-# Lucas Otero | Junior SOC Analyst
-
 <p align="center">
   <img src="./assets/soc-banner.png" width="100%" alt="Lucas Otero - Junior SOC Analyst" />
 </p>
@@ -92,13 +90,12 @@ Current focus:
 
 ## Contact
 
-
 <p align="center">
-  <a href="https://github.com/lu0tero">
-    <img src="https://img.shields.io/badge/GitHub-lu0tero-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
   <a href="https://www.linkedin.com/in/lucas-ayrton-otero">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:luotero.99@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
 </p>
 
