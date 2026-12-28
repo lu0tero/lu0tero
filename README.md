@@ -1,10 +1,17 @@
 # Lucas Otero | Junior SOC Analyst
 
 <p align="center">
-  <img src="https://img.shields.io/badge/BLUE_TEAM-SOC_ANALYST-087EA4?style=for-the-badge&logo=shield&logoColor=white" />
-  <img src="https://img.shields.io/badge/FOCUS-SECURITY_OPERATIONS-123B5D?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/STATUS-OPEN_TO_WORK-16865C?style=for-the-badge" />
+  <img src="./assets/soc-banner.png" width="100%" alt="Lucas Otero - Junior SOC Analyst" />
 </p>
+
+<table align="center">
+  <tr>
+    <td><img src="https://img.shields.io/badge/BLUE_TEAM-SOC_ANALYST-087EA4?style=for-the-badge&logo=shield&logoColor=white" /></td>
+    <td><img src="https://img.shields.io/badge/FOCUS-SECURITY_OPERATIONS-123B5D?style=for-the-badge" /></td>
+    <td><img src="https://img.shields.io/badge/STATUS-OPEN_TO_WORK-16865C?style=for-the-badge" /></td>
+  </tr>
+</table>
+
 
 <p align="center">
   <b>Cybersecurity | Blue Team | Security Operations | Incident Response</b>
@@ -85,8 +92,18 @@ Current focus:
 
 ## Contact
 
-\<p align="center">   \<a href="[https://github.com/lu0tero](https://github.com/lu0tero)">     \<img src="[https://img.shields.io/badge/GitHub-lu0tero-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-lu0tero-181717?style=for-the-badge\&logo=github)" />   \</a>   \<a href="[https://www.linkedin.com/in/lucas-ayrton-otero]">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />   \</a> \</p>
 
-\<p align="center">   \<i>Building practical skills. Investigating threats. Strengthening security.\</i> \</p>
+<p align="center">
+  <a href="https://github.com/lu0tero">
+    <img src="https://img.shields.io/badge/GitHub-lu0tero-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/lucas-ayrton-otero">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
+
+<p align="center">
+  <i>Building practical skills. Investigating threats. Strengthening security.</i>
+</p>
 
 
